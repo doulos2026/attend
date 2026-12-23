@@ -1,5 +1,5 @@
 // 앱 껍데기(아이콘·첫 화면)만 저장합니다. 출석 자료는 저장하지 않고 항상 구글에서 불러옵니다.
-const CACHE = 'attend-shell-v1';
+const CACHE = 'attend-shell-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
